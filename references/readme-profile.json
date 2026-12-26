@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 220｜Rounded Naïve Doodle Vignette: reduces a photo's subject to a few recognisable signs — big outline, minimal features, a little texture, small decorative marks — drawn with rounded, loose, slightly shaky outlines like crayon, colour marker or felt pen, with broken and repeated lines, colour only dabbed in places with gaps and overruns (roughly 70% white, 20% line, 10% colour), two to four sweet, brightened colours from the photo such as cream yellow, peach, fresh green and lake blue, a small subject in generous white space and one rounded, naive handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-220 or asks for cute naive doodles, crayon or marker sketches from a photo.",
-  "short_description": "圆润稚拙手绘涂鸦小品：把照片画成圆润松散、局部点色的可爱手绘涂鸦",
+  "short_description": "彩蜡简笔画·局部点染·帆布手提袋：把照片画成圆润松散、局部点色的可爱手绘涂鸦",
   "zh-CN": {
-    "name": "圆润稚拙手绘涂鸦小品",
+    "name": "彩蜡简笔画·局部点染·帆布手提袋",
+    "old_name": "圆润稚拙手绘涂鸦小品",
+    "open": "你拿蜡笔在白纸上随手涂涂，歪歪扭扭勾出猫狗小车，空处添几句手写大字和小爱心。",
+    "points": [
+      {
+        "title": "三滴水花带出轻泳姿",
+        "text": "游水白猫那张，原图满池深蓝水看着沉，成品只用浅水蓝蜡笔横向轻扫、透出白纸，尾巴旁再添三滴水花。水色轻飘飘托起白猫，水花朝后甩出，往前划水的泳姿立时活了。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "远坡白点变身两只小羊",
+        "text": "探头小牛那张，原图远坡藏着三粒白点似的羊，不细找会错过。成品在栅栏边勾出两只圆滚滚的小绵羊，找到了才发觉，顶上「Good Neighbours」连它们也算进邻居。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "「局部点染」管的是颜料落多少：只在毛色、水波这类关键处轻扫几笔，允许漏白和越线，其余大片全留给纸底。再搭上「断续蜡笔描边」，水色和笔触都有空隙喘气。",
+    "trick_prompt": "米白纸底手绘涂鸦，简化背景，用抖动不闭合的干涩蜡笔描边勾出主体，上色局部点染、允许漏白越线，空处配手写字。",
+    "when": "表情或动作鲜明的日常照片：游水的猫、笑眯眼的狗、探头的小牛，或轮廓利落的老车。",
     "tagline": "把照片画成一枚圆润松散、只在局部点色的可爱手绘涂鸦。",
     "look": "照片主体被提炼成几个识别符号：大轮廓、极简的五官或特征、少量纹理和小装饰记号。线条圆润、松散、略带抖动，像蜡笔、彩色马克笔或签字笔画的，可以断续、重复、不完全闭合，内部只用几笔短线暗示毛感或纹理。颜色只在局部点染，有漏白和越线，大约七成留白、两成线条、一成颜色；配色取照片里两到四种讨喜的颜色并提亮，如奶油黄、蜜桃粉、嫩橙、草木绿、湖水蓝。会配一句圆润稚拙的小手写字，像画的一部分。",
     "traits": ["稚拙涂鸦", "圆润断续线", "局部点染", "七成留白", "手写小字"],
