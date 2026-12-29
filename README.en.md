@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 220｜Rounded Naïve Doodle Vignette
+# XXD Panel 220｜Crayon Doodle · Selective Tinting · Canvas Tote Bag
 
 **Turns a photo into a cute, rounded, loosely drawn doodle with colour dabbed in only a few places.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+With a crayon on white paper, you make a few loose marks and sketch a wobbly cat, dog or little car. In the empty spaces, add a few large handwritten letters and tiny hearts.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Three droplets give the swim a lift"><br><strong>Three droplets give the swim a lift</strong><br>In the image of the white cat swimming, the original photo's deep blue pool feels heavy. The finished image uses just a few light horizontal strokes of pale aqua crayon, letting the white paper show through, then adds three droplets by the tail. The airy blue seems to hold up the white cat, while the splashes flick backwards and bring its forward swimming stroke to life.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Two little sheep from distant white specks"><br><strong>Two little sheep from distant white specks</strong><br>In the image of the peeking calves, three sheep sit like tiny white specks on the far slope of the original photo; they're easy to miss unless you look closely. In the finished image, two round little sheep appear by the fence. Once you spot them, you realise “Good Neighbours” includes them too.</td>
+  </tr>
+</table>
+
+**Steal this trick:** “Selective tinting” is about how much colour you put down: make just a few light strokes at key spots, like fur or ripples, allow some white to show and let the colour run over the lines, then leave the large areas of paper untouched. Pair that with “broken crayon outlines” so both the washes and the crayon lines have room to breathe.
+
+Copy this line:
+
+> Hand-drawn doodle on an off-white paper background, simplified background, main subject outlined with shaky, open, dry crayon lines; selective tinting for colour, with some white showing and colour allowed to cross the lines; handwritten words in the empty spaces.
+
+**When to use it:** Everyday photos with a clear expression or action: a cat swimming, a dog squinting with a grin, a little calf peeking out, or an old car with a crisp outline.
+
+**Formerly:** Rounded Naïve Doodle Vignette<br>**Keywords:** Naive doodle · Rounded broken lines · Dabbed colour · Seventy percent white · Small handwriting
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 220 prompt.
 
-- **What it looks like:** Your subject is boiled down to a few recognisable signs: the big outline, a minimal face or key features, a little texture and some small decorative marks. Lines are rounded, loose and slightly shaky, as if drawn in crayon, colour marker or felt pen, and may break off, double up or stay open, with only a few short strokes inside to hint at fur or texture. Colour is dabbed on in places, with gaps and overruns: roughly seventy percent white, twenty percent line and ten percent colour, using two to four sweet, brightened colours from the photo such as cream yellow, peach, soft orange, leaf green and lake blue. One small rounded, naive handwritten line is included as part of the drawing.
-- **Keywords:** Naive doodle · Rounded broken lines · Dabbed colour · Seventy percent white · Small handwriting
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

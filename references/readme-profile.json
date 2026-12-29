@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 220｜Rounded Naïve Doodle Vignette: reduces a photo's subject to a few recognisable signs — big outline, minimal features, a little texture, small decorative marks — drawn with rounded, loose, slightly shaky outlines like crayon, colour marker or felt pen, with broken and repeated lines, colour only dabbed in places with gaps and overruns (roughly 70% white, 20% line, 10% colour), two to four sweet, brightened colours from the photo such as cream yellow, peach, fresh green and lake blue, a small subject in generous white space and one rounded, naive handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-220 or asks for cute naive doodles, crayon or marker sketches from a photo.",
+  "skill_description": "XXD Panel 220｜Crayon Doodle · Selective Tinting · Canvas Tote Bag: reduces a photo's subject to a few recognisable signs — big outline, minimal features, a little texture, small decorative marks — drawn with rounded, loose, slightly shaky outlines like crayon, colour marker or felt pen, with broken and repeated lines, colour only dabbed in places with gaps and overruns (roughly 70% white, 20% line, 10% colour), two to four sweet, brightened colours from the photo such as cream yellow, peach, fresh green and lake blue, a small subject in generous white space and one rounded, naive handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-220 or asks for cute naive doodles, crayon or marker sketches from a photo. Formerly Rounded Naïve Doodle Vignette.",
   "short_description": "彩蜡简笔画·局部点染·帆布手提袋：把照片画成圆润松散、局部点色的可爱手绘涂鸦",
   "zh-CN": {
     "name": "彩蜡简笔画·局部点染·帆布手提袋",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Rounded Naïve Doodle Vignette",
+    "name": "Crayon Doodle · Selective Tinting · Canvas Tote Bag",
+    "old_name": "Rounded Naïve Doodle Vignette",
+    "open": "With a crayon on white paper, you make a few loose marks and sketch a wobbly cat, dog or little car. In the empty spaces, add a few large handwritten letters and tiny hearts.",
+    "points": [
+      {
+        "title": "Three droplets give the swim a lift",
+        "text": "In the image of the white cat swimming, the original photo's deep blue pool feels heavy. The finished image uses just a few light horizontal strokes of pale aqua crayon, letting the white paper show through, then adds three droplets by the tail. The airy blue seems to hold up the white cat, while the splashes flick backwards and bring its forward swimming stroke to life.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Two little sheep from distant white specks",
+        "text": "In the image of the peeking calves, three sheep sit like tiny white specks on the far slope of the original photo; they're easy to miss unless you look closely. In the finished image, two round little sheep appear by the fence. Once you spot them, you realise “Good Neighbours” includes them too.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "“Selective tinting” is about how much colour you put down: make just a few light strokes at key spots, like fur or ripples, allow some white to show and let the colour run over the lines, then leave the large areas of paper untouched. Pair that with “broken crayon outlines” so both the washes and the crayon lines have room to breathe.",
+    "trick_prompt": "Hand-drawn doodle on an off-white paper background, simplified background, main subject outlined with shaky, open, dry crayon lines; selective tinting for colour, with some white showing and colour allowed to cross the lines; handwritten words in the empty spaces.",
+    "when": "Everyday photos with a clear expression or action: a cat swimming, a dog squinting with a grin, a little calf peeking out, or an old car with a crisp outline.",
     "tagline": "Turns a photo into a cute, rounded, loosely drawn doodle with colour dabbed in only a few places.",
     "look": "Your subject is boiled down to a few recognisable signs: the big outline, a minimal face or key features, a little texture and some small decorative marks. Lines are rounded, loose and slightly shaky, as if drawn in crayon, colour marker or felt pen, and may break off, double up or stay open, with only a few short strokes inside to hint at fur or texture. Colour is dabbed on in places, with gaps and overruns: roughly seventy percent white, twenty percent line and ten percent colour, using two to four sweet, brightened colours from the photo such as cream yellow, peach, soft orange, leaf green and lake blue. One small rounded, naive handwritten line is included as part of the drawing.",
     "traits": ["Naive doodle", "Rounded broken lines", "Dabbed colour", "Seventy percent white", "Small handwriting"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "丸みのある素朴な手描きドゥードル",
-    "tagline": "写真を、丸くゆるい線で描き、ところどころだけ色を差したかわいい手描きドゥードルにします。",
+    "name": "クレヨンの落書き・部分着彩・キャンバストート",
+    "old_name": "丸みのある素朴な手描きドゥードル",
+    "open": "白い紙にクレヨンでさらさらと、猫や犬、小さな車を少しゆがんだ線で描きます。空いたところには手書きの大きな文字と小さなハートを添えます。",
+    "points": [
+      {
+        "title": "3つの水しぶきで泳ぎを見せる",
+        "text": "泳ぐ白猫の絵です。元の写真はプールいっぱいの深い青い水が重たく見えますが、絵では薄い水色のクレヨンを横にさっと走らせ、白い紙を透かしています。しっぽのそばに水しぶきを3つ足すと、軽い水色が白猫をふわりと支え、水しぶきが後ろへ飛んで、前へかく動きがすっと伝わります。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "遠くの白い点が2匹の子羊に",
+        "text": "顔を出す子牛の絵です。元の写真では、遠い斜面に白い点のような羊が3匹います。よく見ないと気づきません。絵では柵のそばに、丸々した子羊を2匹描いています。見つけてから上の「Good Neighbours」を読むと、子羊たちもご近所さんに数えられているとわかります。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "「部分着彩」は、色をどれだけ置くかを決める手法です。毛色や水面のような大事なところにだけ、軽く数筆をのせます。白を残したり線からはみ出したりしても大丈夫で、広い部分は紙の地に任せます。そこに「途切れたクレヨンの輪郭線」を合わせると、水の色にも線にもすき間ができて、画面にゆとりが生まれます。",
+    "trick_prompt": "生成り色の紙を背景にした手描きの落書き。背景は簡略化し、揺れて途切れ、閉じきらないかすれたクレヨンの輪郭線で主役を描く。部分着彩で色をのせ、白を残したり線からはみ出したりしてよい。空いたところに手書き文字を添える。",
+    "when": "表情や動きがはっきりした日常の写真に向いています。泳ぐ猫、目を細めて笑う犬、顔を出す子牛、輪郭のすっきりした古い車などです。",
+    "tagline": "写真を、丸みのあるゆるい線で描き、ところどころだけ色を添えたかわいい手描きの落書きにします。",
     "look": "主役を、大きな輪郭、最小限の顔や特徴、少しの質感、小さな飾り記号といった、いくつかの目印に絞ります。線は丸く、ゆるく、少し震えていて、クレヨンやカラーマーカー、サインペンで描いたようです。途切れたり、重なったり、閉じきらなかったりしてよく、内側は短い線を数本入れて毛並みや質感を匂わせるだけです。色は部分的に差すだけで、塗り残しやはみ出しがあり、おおよそ余白七割、線二割、色一割。配色は写真から好ましい色を二〜四色選んで明るくしたクリームイエロー、ピーチ、若いオレンジ、草色、湖の青などです。丸く素朴な手書きの一言が、絵の一部のように添えられます。",
-    "traits": ["素朴なドゥードル", "丸く途切れる線", "部分的な差し色", "七割の余白", "小さな手書き文字"],
+    "traits": ["子どもっぽい落書き", "丸く途切れた線", "部分着彩", "7割の余白", "小さな手書き文字"],
     "good": [
       "かわいい特徴のある主役：子犬、猫、子ども、鉢植え",
       "シンプルな小物や日常の瞬間：ミルクティー、リュック、ピクニック",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "둥글고 소박한 손그림 두들",
-    "tagline": "사진을 둥글고 느슨한 선에 군데군데만 색을 더한 귀여운 손그림 두들로 그립니다.",
+    "name": "크레용 드로잉 · 부분 포인트 채색 · 캔버스 가방",
+    "old_name": "둥글고 소박한 손그림 두들",
+    "open": "흰 종이에 크레용으로 쓱쓱 낙서하듯 그려요. 삐뚤빼뚤한 고양이와 강아지, 작은 자동차를 그리고 빈 곳에는 손글씨로 큼직한 글자 몇 개와 작은 하트를 더해요.",
+    "points": [
+      {
+        "title": "물보라 세 방울로 살아난 헤엄",
+        "text": "헤엄치는 흰 고양이 그림은 원본 사진의 짙푸른 수영장 물이 묵직해 보여요. 완성 그림에서는 연한 물빛 크레용을 가로로 살살 쓸어 흰 종이가 비치게 하고, 꼬리 옆에 물보라 세 방울을 더했어요. 물빛이 흰 고양이를 가볍게 감싸고 물방울이 뒤로 튀어, 앞으로 헤엄치는 모습이 금세 살아나요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "먼 언덕의 흰 점, 아기 양 두 마리",
+        "text": "울타리 너머로 얼굴을 내민 송아지 그림은 원본 사진의 먼 언덕에 양 세 마리가 흰 점처럼 숨어 있어요. 자세히 찾지 않으면 놓치기 쉬워요. 완성 그림에서는 울타리 옆에 동글동글한 아기 양 두 마리를 그려 넣었어요. 그 양들을 발견하고 나서야 위쪽의 'Good Neighbours'에 양들도 이웃으로 포함돼 있다는 걸 알아차려요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "'부분 포인트 채색'은 색을 얼마나 올릴지 정하는 방법이에요. 털색이나 물결처럼 중요한 곳에만 가볍게 몇 획 쓸고, 종이가 비치거나 선을 넘어도 괜찮아요. 나머지 넓은 곳은 종이 바탕에 맡겨요. 여기에 '끊긴 크레용 윤곽선'을 더하면 물빛과 획 사이에도 숨 쉴 틈이 생겨요.",
+    "trick_prompt": "미색을 띤 흰 종이에 손으로 그린 낙서, 배경은 단순하게, 흔들리고 닫히지 않은 마른 크레용 윤곽선으로 주인공을 그리고 부분 포인트 채색, 종이가 비치거나 선을 넘어도 괜찮음, 빈 곳에 손글씨 추가",
+    "when": "표정이나 동작이 또렷한 일상 사진에 잘 어울려요. 헤엄치는 고양이, 눈을 가늘게 뜨고 웃는 강아지, 고개를 내민 송아지, 윤곽이 깔끔한 오래된 자동차 같은 사진이요.",
+    "tagline": "사진을 둥글고 느슨한 선으로 그린 귀여운 손그림 낙서로 바꾸고, 색은 몇 군데만 살짝 더해요.",
     "look": "주인공을 큰 윤곽, 아주 간단한 얼굴이나 특징, 약간의 질감, 작은 장식 표시 같은 몇 가지 알아볼 수 있는 기호로 줄입니다. 선은 둥글고 느슨하며 살짝 떨려서 크레용, 컬러 마커, 사인펜으로 그린 것 같고, 끊기거나 겹치거나 닫히지 않아도 되며, 안쪽에는 짧은 선 몇 개로 털이나 질감만 암시합니다. 색은 일부에만 칠해 빈틈과 삐져나감이 있고, 대략 여백 7할, 선 2할, 색 1할입니다. 색은 사진에서 호감 가는 색 두세 가지에서 네 가지를 골라 밝게 다듬은 크림 노랑, 복숭아 분홍, 연한 주황, 풀색, 호수 파랑 등입니다. 둥글고 서툰 손글씨 한 줄이 그림의 일부처럼 들어갑니다.",
-    "traits": ["서툰 두들", "둥글고 끊기는 선", "부분 채색", "7할 여백", "작은 손글씨"],
+    "traits": ["서툰 손맛의 낙서", "둥글고 끊긴 선", "부분 포인트 채색", "여백이 70%인 구성", "작은 손글씨"],
     "good": [
       "귀여운 특징이 있는 주인공: 강아지, 고양이, 아이, 화분",
       "단순한 소품이나 일상 순간: 밀크티 한 잔, 배낭, 피크닉",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسوم عفوية صغيرة بخطوط مستديرة",
-    "tagline": "يحوّل الصورة إلى رسم عفوي لطيف بخطوط مستديرة حرّة وألوان موضوعة في أماكن قليلة فقط.",
+    "name": "رسم بالألوان الشمعية · تلوين جزئي بلمسات · حقيبة قماشية",
+    "old_name": "رسوم عفوية صغيرة بخطوط مستديرة",
+    "open": "ترسم بالألوان الشمعية على ورقة بيضاء بعفوية، فتخطّ قططاً وكلاباً وسيارات بخطوط متعرجة، وتضيف في المساحات الفارغة عبارات بخط اليد وقلوباً صغيرة.",
+    "points": [
+      {
+        "title": "ثلاث قطرات ماء توحي بسباحة خفيفة",
+        "text": "في صورة القطة البيضاء السابحة، تبدو مياه المسبح الزرقاء الداكنة في الصورة الأصلية ثقيلة. أما الرسم، فلا يستخدم إلا ضربات أفقية خفيفة بالألوان الشمعية بلون أزرق فاتح مائل إلى لون الماء، مع إظهار بياض الورق، ويضيف ثلاث قطرات ماء بجانب الذيل. يبدو الماء الفاتح كأنه يحمل القطة البيضاء، وتتطاير القطرات إلى الخلف، فتنبض حركة السباحة إلى الأمام.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "نقاط بيضاء على التل البعيد تصير خروفين",
+        "text": "في صورة العجلين المطلّين، تظهر على المرعى البعيد ثلاثة خراف تبدو كنقاط بيضاء، وقد تفوتك إن لم تدقّق. أما الرسم، فيرسم بجانب السياج خروفين صغيرين مستديرين. وحين تلاحظهما، تكتشف أن عنوان «Good Neighbours» المكتوب أعلى الرسم يعدّهما أيضاً من الجيران.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "يتحكم «التلوين الجزئي بلمسات لونية» في مقدار اللون: تمريرات خفيفة قليلة عند المواضع الأساسية مثل لون الفرو وتموجات الماء، مع السماح بظهور الورق الأبيض وتجاوز الخطوط، وترك المساحات الكبيرة الأخرى لبياض الورق. وأضف إليه «خطوط تحديد شمعية متقطعة»، فتظل بين لون الماء وآثار القلم فراغات.",
+    "trick_prompt": "خلفية ورقية بلون عاجي، ورسم يدوي بأسلوب خربشة مع خلفية مبسطة. خطوط شمعية جافة ومتذبذبة وغير مغلقة تحدد العنصر الرئيسي، وتلوين جزئي بلمسات لونية مع ترك مساحات بيضاء وتجاوز اللون لحدود الشكل، وكتابة يدوية في المساحات الفارغة.",
+    "when": "للصور اليومية ذات التعابير أو الحركات الواضحة: قطة تسبح، أو كلب يبتسم وقد ضاقت عيناه، أو عجل يطلّ، أو سيارة قديمة ذات ملامح واضحة.",
+    "tagline": "يحوّل الصورة إلى خربشة يدوية لطيفة بخطوط مستديرة وعفوية، مع لمسات لونية في مواضع قليلة فقط.",
     "look": "يُختزل العنصر الرئيسي إلى بضع علامات تدل عليه: الحدود الكبيرة، وملامح أو سمات مبسّطة جداً، وقليل من الملمس، وعلامات زخرفية صغيرة. الخطوط مستديرة حرّة ومرتعشة قليلاً كأنها بقلم شمع أو قلم تحديد ملون أو قلم لبّادي، وقد تنقطع أو تتكرر أو تبقى مفتوحة، ولا يوجد في الداخل إلا ضربات قصيرة قليلة توحي بالفرو أو الملمس. يُوضع اللون في أماكن متفرقة مع فجوات وتجاوزات للحدود: نحو سبعين في المئة فراغ، وعشرين خطوط، وعشرة ألوان، من لونين إلى أربعة لطيفة مأخوذة من الصورة ومفتّحة، مثل الأصفر الكريمي والخوخي والبرتقالي الطري والأخضر العشبي وأزرق البحيرة. وترافقه عبارة صغيرة بخط يد مستدير عفوي كأنها جزء من الرسم.",
-    "traits": ["رسم عفوي ساذج", "خطوط مستديرة متقطعة", "تلوين متفرق", "سبعون في المئة فراغ", "خط يد صغير"],
+    "traits": ["خربشة طفولية بسيطة", "خطوط مستديرة ومتقطعة", "تلوين جزئي بلمسات لونية", "ترك نحو سبعين بالمئة من المساحة بيضاء", "كتابة يدوية صغيرة"],
     "good": [
       "عناصر لها ملامح محببة: جرو، قطة، طفل، نبتة في أصيص",
       "أشياء صغيرة أو لحظات يومية بسيطة: كوب شاي بالحليب، حقيبة ظهر، نزهة",
